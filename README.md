@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0058-length-of-last-word) |
+| [0071-simplify-path](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0071-simplify-path) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Bishal0019/LeetCodeDSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Dynamic Programming
 |  |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0071-simplify-path) |
 ## Bracket Sequences
 |  |
 | ------- |
