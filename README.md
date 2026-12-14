@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0069-sqrtx) |
 | [0836-rectangle-overlap](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0836-rectangle-overlap) |
 ## Recursion
 |  |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0069-sqrtx](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0069-sqrtx) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -181,4 +183,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0056-merge-intervals) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
