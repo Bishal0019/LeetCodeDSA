@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0071-simplify-path) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Bishal0019/LeetCodeDSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3894-traffic-signal-color](https://github.com/Bishal0019/LeetCodeDSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0069-sqrtx) |
 | [0836-rectangle-overlap](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0836-rectangle-overlap) |
+| [3894-traffic-signal-color](https://github.com/Bishal0019/LeetCodeDSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -173,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Bishal0019/LeetCodeDSA/tree/master/0054-spiral-matrix) |
+| [3894-traffic-signal-color](https://github.com/Bishal0019/LeetCodeDSA/tree/master/3894-traffic-signal-color) |
 ## Algorithm X
 |  |
 | ------- |
